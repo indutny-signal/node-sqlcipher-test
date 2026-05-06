@@ -2,6 +2,7 @@
 # SPDX-License-Identifier: AGPL-3.0-only
 #
 
+
 FROM ubuntu:focal-20240530@sha256:fa17826afb526a9fc7250e0fbcbfd18d03fe7a54849472f86879d8bf562c629e
 
 # Avoid getting prompted to configure things during installation.
